@@ -1,10 +1,48 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.0\
-**Last Updated:** 2026-11-28 00:32:05
+**Version:** 1.0.5\
+**Last Updated:** 2026-11-28 18:40:13
 
 # Engineering Dictionary for AI agents
 
 本仓库为工程协作与研究提供双语术语、资源命名与版本协议，以及记录验收证据时可复用的结构。本文提供项目上下文和查找路径。操作要求见 [AGENTS.md](AGENTS.md)。
+
+## 外部项目使用
+
+### 根据工程字典更新
+
+在目标项目中打开 Codex，并让该项目的 `AGENTS.md` 链接到本节。首次接入时，可以在消息中附上本页路径或链接。之后可直接发出「根据工程字典更新」。
+
+收到这句话时，直接检查并按需更新当前项目根目录的 `README.md` 和 `AGENTS.md`。
+
+- `README.md` 提供项目简介和导航，`AGENTS.md` 记录操作规则。缺失时补齐，以项目已有内容为依据。
+- 已有 `README__agents.md` 时，按需更新其中的智能体上下文和导航。缺失时，只有确实需要独立说明项目背景、目录关系或阅读顺序时才创建。项目使用独立上下文文档时，从 `AGENTS.md` 链接到该文档。
+- 更新已有文件时，保留项目正文和仍适用的规则，补齐页首与导航。项目已采用的工程词典规则以对应协议为准，将冲突的旧规则改为协议引用。按文档修订规则更新实际改动文件的版本和时间。
+- 核对文件名大小写、UTF-8、相对链接及锚点，并报告改动。其他项目文件按用户指定的范围处理。
+
+### 可选的 PowerShell 脚本
+
+需要手动运行脚本时，在其他项目的根目录运行初始化脚本，如需新建 `README.md`，用 `-Summary` 传入一句项目简介。`-Target` 默认为当前目录，也可以指定一个已存在的项目根目录。[初始化脚本](scripts/init-project-docs.ps1)
+
+```powershell
+& "$env:USERPROFILE\engineering-dictionary\scripts\init-project-docs.ps1" -Summary '记录各主题的数学读书笔记。'
+```
+
+脚本按仓库约定的大小写生成 `README.md`、`AGENTS.md` 和 `README__agents.md`，填写初始版本和当地时间，并加入相对导航链接。对于已有项目，在项目根目录运行同一个脚本。现有 `README.md` 时可省略 `-Summary`。脚本保留原有正文，补齐页首、导航和协议引用，并按照修订规则更新实际改动的文档。若原有规则与工程词典冲突，例如仍按日期更新修订版本，请审查并移除过时条款。
+
+### 按任务查阅协议
+
+在调用项目的 `AGENTS.md` 中声明采用哪些工程词典规则。以调用项目为工作目录，按任务直接读取下表中的文件或章节。调用项目的 `AGENTS.md` 负责记录本项目的目录结构、工具约定和适用例外。
+
+| 任务 | 查阅入口 |
+| --- | --- |
+| 新建或重命名文件 | [文件命名协议](protocols/file-naming.md) |
+| 新建或重命名目录 | [目录命名协议](protocols/directory-naming.md) |
+| 新增文档或调整页首 | [文档布局](SPECIFICATION.md#document-layout) |
+| 更新文档修订版本 | [文档修订版本](protocols/versioning.md#document-revision-version) |
+
+同一台电脑上可优先读工程词典的本地副本，例如 PowerShell 下的 `$env:USERPROFILE\engineering-dictionary`。本地副本不可用时，可读取 GitHub 上对应的文件。需要团队或 CI 使用同一版规则时，将引用链接固定到同一个提交。[GitHub 上的工程词典](https://github.com/bojuewang/engineering-dictionary)
+
+例如，`booklets` 可在自己的 `AGENTS.md` 中写入「修改文档页首或更新修订版本时，读取工程词典的文档布局和文档修订版本章节。」规则细节随所引用的工程词典版本维护。
 
 ## 建议阅读顺序
 
