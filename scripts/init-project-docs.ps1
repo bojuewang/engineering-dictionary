@@ -16,6 +16,9 @@ if ($Summary -match '[\r\n]') {
 }
 
 $root = 'https://github.com/bojuewang/engineering-dictionary/blob/main'
+$externalGuide = '[Engineering Dictionary external project guide]' + "($root/README__agents.md#%E5%A4%96%E9%83%A8%E9%A1%B9%E7%9B%AE%E4%BD%BF%E7%94%A8)"
+$workflowRule = "- For Engineering Dictionary tasks, read this project's applicable instructions and follow the $externalGuide. Confirm the target checkout and acceptance criteria, perform the authorized changes here, and report the checks run and their results."
+$markdownRule = "- When creating or updating Markdown, follow the [Chinese writing and terminology rules]($root/SPECIFICATION.md#%E4%B8%AD%E6%96%87%E5%86%99%E4%BD%9C%E4%B8%8E%E6%9C%AF%E8%AF%AD%E6%A0%BC%E5%BC%8F) for Chinese prose and the [GitHub Markdown and math rules]($root/SPECIFICATION.md#github-markdown-%E4%B8%8E%E6%95%B0%E5%AD%A6%E5%85%AC%E5%BC%8F) for Markdown and formulas."
 $stamp = Get-Date -Format 'yyyy-MM-dd HH:mm:ss'
 $header = @"
 **Email:** bojue.math@gmail.com\
@@ -72,6 +75,9 @@ foreach ($name in $documents.Keys) {
         if ($name -eq 'README.md' -and !$Summary) {
             throw 'Supply -Summary when README.md needs to be created.'
         }
+        if ($name -eq 'AGENTS.md') {
+            $template += "`n$markdownRule`n$workflowRule"
+        }
         $changes[$name] = "$header`n`n$template`n" -replace '\r\n', "`n"
         continue
     }
@@ -93,6 +99,12 @@ foreach ($name in $documents.Keys) {
     if (!$body.Contains($section)) {
         $body = $body.TrimEnd("`r", "`n") + "`n`n## Engineering Dictionary`n`n$section`n"
         $body = $body.TrimStart("`r", "`n")
+    }
+    if ($name -eq 'AGENTS.md' -and !$body.Contains($markdownRule)) {
+        $body = $body.Replace($section, "$section`n$markdownRule")
+    }
+    if ($name -eq 'AGENTS.md' -and !$body.Contains($workflowRule)) {
+        $body = $body.Replace($markdownRule, "$markdownRule`n$workflowRule")
     }
     if ($metadata.Success -and $original -ceq ($metadata.Value + $body) -and
         $metadata.Value.StartsWith('**Email:** bojue.math@gmail.com\' + "`n", [StringComparison]::Ordinal)) {

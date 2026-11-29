@@ -1,6 +1,6 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.0\
-**Last Updated:** 2026-11-28 00:32:05
+**Version:** 1.0.1\
+**Last Updated:** 2026-11-29 11:16:36
 
 # `Term template`
 
@@ -23,3 +23,5 @@ flowchart LR
 ```
 
 相关概念使用指向其标题的相对链接，可集中在定义后的 `Related terms` 段落。仅在有助于理解时补充区别或示例。引用外部标准时给出可核实的来源。新增词条后，在最相关的类别登记一次。[`Engineering taxonomy`](../dictionary/taxonomy.md)
+
+执行新增词条命令时, 核对定义唯一、分类索引可跳转, 并在交付中记录结果. [工作命令](../README.md#工作命令)

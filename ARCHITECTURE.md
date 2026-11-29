@@ -1,6 +1,6 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.0\
-**Last Updated:** 2026-11-28 00:32:05
+**Version:** 1.0.1\
+**Last Updated:** 2026-11-29 11:16:36
 
 # `Architecture`
 
@@ -20,6 +20,6 @@ flowchart LR
 
 ## `Audience-oriented documentation architecture`
 
-[README.md](README.md) is the human entry point. [AGENTS.md](AGENTS.md) is the operational entry point for agents and links directly to [README__agents.md](README__agents.md) for context. Both reading paths lead to shared sources, as shown in the [navigation diagram](README.md).
+[README.md](README.md) is the human entry point. [AGENTS.md](AGENTS.md) is the operational entry point for agents and links directly to [README__agents.md](README__agents.md) for context. An agent in an external project starts at the target project's instruction file and follows its reference to the [external project guide](README__agents.md#外部项目使用). All three paths lead to shared sources and the same [work command workflow](README.md#工作命令).
 
 Each fact, rule, plan, or verification claim has one authoritative home. Audience-specific documents summarize what readers need to get started and link to the owner for details. Update the owner first when information changes, then check the affected links and summaries. See the [responsibility and ownership rules](SPECIFICATION.md#audience-oriented-documentation-architecture).

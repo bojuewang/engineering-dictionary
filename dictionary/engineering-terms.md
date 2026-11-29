@@ -1,6 +1,6 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.0\
-**Last Updated:** 2026-11-28 00:32:05
+**Version:** 1.0.1\
+**Last Updated:** 2026-11-29 11:16:36
 
 # `Engineering terms`
 
@@ -192,6 +192,8 @@ flowchart LR
 `Chinese equivalent` 工作流
 
 为达成某个结果而组织的一组活动及其依赖关系。[`Pipeline`](#pipeline)
+
+本仓库的工作流示例见[工作命令](../README.md#工作命令).
 
 ## `Acceptance criterion`
 

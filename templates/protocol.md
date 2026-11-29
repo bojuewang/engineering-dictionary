@@ -1,5 +1,5 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.0\
+**Version:** 1.0.1\
 **Last Updated:** YYYY-MM-DD HH:mm:ss
 
 # `Protocol name`
@@ -38,3 +38,5 @@ flowchart LR
 ## `Verification`
 
 说明如何检查规则是否满足，以及各检查方法的适用范围。
+
+说明执行者如何在目标项目中验证产物, 并指出可随交付附上的检查结果. [工作命令](../README.md#工作命令)

@@ -1,6 +1,6 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.0\
-**Last Updated:** 2026-11-28 00:32:05
+**Version:** 1.0.1\
+**Last Updated:** 2026-11-29 11:16:36
 
 # `Directory naming protocol`
 
@@ -37,3 +37,5 @@ flowchart LR
 ## `Verification`
 
 核对各级名称是否符合拼写、可移植性或明确的例外，并确认同级目录职责清楚。修改现有目录名时，应依据维护授权并更新受影响的引用。
+
+执行目录命名任务时, 在目标仓库检查实际路径各级的拼写和大小写, 并报告结果. [工作命令](../README.md#工作命令)

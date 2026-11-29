@@ -1,8 +1,10 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.0\
-**Last Updated:** 2026-11-28 00:32:05
+**Version:** 1.0.1\
+**Last Updated:** 2026-11-29 11:16:36
 
 # `Semantic relationships`
+
+编写任务时, 用下列关系将需求连接到验收条件和证据. 执行步骤见[工作命令](../README.md#工作命令).
 
 ## 跨类别关系
 

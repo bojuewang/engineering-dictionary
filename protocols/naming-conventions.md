@@ -1,6 +1,6 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.0\
-**Last Updated:** 2026-11-28 00:32:05
+**Version:** 1.0.1\
+**Last Updated:** 2026-11-29 11:16:36
 
 # `Naming conventions`
 
@@ -53,6 +53,8 @@ flowchart LR
 ## `Verification`
 
 按对象类型检查所属命名规则，核对标识是否唯一、稳定并能解析到对象。路径检查采用相应命名协议，公开源码标识通过已有调用和生态规则核对。
+
+执行产物命名任务时, 先确认资源类型和验收条件, 再按对应协议检查目标仓库中的实际名称. [工作命令](../README.md#工作命令)
 
 ## `Naming by example`
 

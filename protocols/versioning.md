@@ -1,6 +1,6 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.1\
-**Last Updated:** 2026-11-28 18:26:45
+**Version:** 1.0.2\
+**Last Updated:** 2026-11-29 11:16:36
 
 # `Versioning protocol`
 
@@ -52,3 +52,5 @@ flowchart LR
 ## `Verification`
 
 核对发布标签指向预期的 `Git` 提交，存档标识能追溯到对应版本，按日期索引的记录日期有效。发布前确认已获授权，并在使用兼容性版本规则时核对已声明的接口和实际变更。
+
+执行文档更新任务时, 比对改动前后的修订版本, 并核对页首记录的实际修改时间. [工作命令](../README.md#工作命令)

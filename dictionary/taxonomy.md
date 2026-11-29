@@ -1,12 +1,14 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.0\
-**Last Updated:** 2026-11-28 00:32:05
+**Version:** 1.0.1\
+**Last Updated:** 2026-11-29 11:16:36
 
 # `Engineering taxonomy`
 
 - **并列**：从同一个类别发出的箭头表示分类归属。每个词条只归入一类。
 - **平行**：虚线连接可以从不同角度对照的概念。
 - **有向关系**：词条之间带标签的箭头按起点到终点阅读。跨类别关系见[术语关系图](semantic-relationships.md)。
+
+查阅任务相关概念后, 可用[工作命令](../README.md#工作命令)把需求、验收条件和核查证据落实到当前任务.
 
 ## `Systems and design`
 
