@@ -1,6 +1,6 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.7\
-**Last Updated:** 2026-11-30 00:33:02
+**Version:** 1.0.8\
+**Last Updated:** 2026-11-30 14:38:58
 
 # Engineering Dictionary
 
@@ -38,21 +38,21 @@ flowchart LR
 
 ## 开始工作
 
-1. **对齐需求。** 先写清楚要交付什么，以及什么条件算通过。[`Requirement`](dictionary/engineering-terms.md#requirement) · [`Acceptance criterion`](dictionary/engineering-terms.md#acceptance-criterion)
-2. **给产物命名。** 如 `experiments/001/results.csv`，目录说明实验编号，文件说明内容。[命名示例教学](protocols/naming-conventions.md#naming-by-example) · [文件命名](protocols/file-naming.md) · [目录命名](protocols/directory-naming.md)
-3. **验收并留证。** 例如，要求每个交易日恰好一条记录，就核对日期集合并检查重复值，保存检查结果。[`Verification`](dictionary/engineering-terms.md#verification) · [`Evidence`](dictionary/engineering-terms.md#evidence)
+1. **对齐需求. ** 先写清楚要交付什么, 以及什么条件算通过. [Requirement](dictionary/engineering-terms.md#requirement) · [Acceptance criterion](dictionary/engineering-terms.md#acceptance-criterion)
+2. **给产物命名. ** 如 `experiments/001/results.csv`, 目录说明实验编号, 文件说明内容. [命名示例教学](protocols/naming-conventions.md#naming-by-example) · [文件命名](protocols/file-naming.md) · [目录命名](protocols/directory-naming.md)
+3. **验收并留证. ** 例如, 要求每个交易日恰好一条记录, 就核对日期集合并检查重复值, 保存检查结果. [Verification](dictionary/engineering-terms.md#verification) · [Evidence](dictionary/engineering-terms.md#evidence)
 
 ## 工作命令
 
-1. 指定目标仓库、任务、交付物和验收条件. 人类从本页选用协议. 智能体先读目标仓库根目录的 `AGENTS.md` 及适用的作用域指令, 再按链接查阅规则.
+1. 指定目标仓库, 任务, 交付物和验收条件. 人类从本页选用协议. 智能体先读目标仓库根目录的 `AGENTS.md` 及适用的作用域指令, 再按链接查阅规则.
 2. 确认工作目录与已有修改. 在 Git 仓库可运行 `git rev-parse --show-toplevel` 和 `git status --short`. 查阅适用规则后, 在目标仓库执行获授权的修改并保留已有工作.
-3. 实际运行适用的检查. 在 Git 仓库可运行 `git diff --check`, 并另外核对新增文件和任务的验收条件. 交付时记录改动路径、检查结果和未验证事项.
+3. 实际运行适用的检查. 在 Git 仓库可运行 `git diff --check`, 并另外核对新增文件和任务的验收条件. 交付时记录改动路径, 检查结果和未验证事项.
 
 | 执行者 | 可交办的工作命令 |
 | --- | --- |
 | 人类 | 在工程词典补充一个指定词条, 按模板更新术语表和分类索引, 检查定义唯一且索引可跳转. |
 | 内部智能体 | 在工程词典补充一个指定词条. 先读 `AGENTS.md` 及适用的作用域指令, 按模板更新术语表和分类索引, 检查定义唯一且索引可跳转, 并报告结果. |
-| 外部项目智能体 | 根据工程字典更新. 先读目标项目的 `AGENTS.md` 及适用的作用域指令, 再按外部指南更新目标项目文档. 核对页首、链接和协议引用, 并报告目标仓库和采用的规则来源. 首次接入时随命令附上可读取的入口. [根据工程字典更新](README__agents.md#根据工程字典更新) |
+| 外部项目智能体 | 根据工程字典更新. 先读目标项目的 `AGENTS.md` 及适用的作用域指令, 再按外部指南更新目标项目文档. 核对页首, 链接和协议引用, 并报告目标仓库和采用的规则来源. 首次接入时随命令附上可读取的入口. [根据工程字典更新](README__agents.md#根据工程字典更新) |
 
 [词条模板](templates/term.md) · [外部项目使用](README__agents.md#外部项目使用) · [核查记录](VERIFICATION.md)
 

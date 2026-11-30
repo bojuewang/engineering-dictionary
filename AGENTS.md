@@ -1,26 +1,26 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.3\
-**Last Updated:** 2026-11-30 00:27:54
+**Version:** 1.0.5\
+**Last Updated:** 2026-11-30 14:36:31
 
-# Internal AI agents instructions
+# 内部 AI 智能体指令
 
-## Work commands
+## 工作命令
 
-Start by reading the applicable scoped instructions. Follow the [README workflow](README.md#工作命令) for every work command. Confirm the target checkout, existing changes, deliverable, and acceptance criteria. Read the applicable rules, perform the authorized work in that checkout, and run the applicable checks. Report changed paths, observed results, and any acceptance conditions still unverified.
+先阅读适用的作用域指令. 每项工作命令均按 [README 中的工作流程](README.md#工作命令)执行. 确认目标检出目录, 已有修改, 交付物和验收条件. 查阅适用规则后, 在该目录内完成获授权的工作并运行适用的检查. 报告改动路径, 实际检查结果以及尚未验证的验收条件.
 
-Use this entry point in local and remote sessions working on this repository. Only agents working in another repository consult [README__agents.md](README__agents.md#外部项目使用), after reading the target project's instructions.
+在本仓库工作的本地和远程会话均使用本文件作为入口. 只有在其他仓库工作的智能体才查阅[外部项目使用指南](README__agents.md#外部项目使用), 并须先阅读目标项目的指令.
 
-## Maintenance rules
+## 维护规则
 
-1. Before structural changes, read [README.md](README.md), [ARCHITECTURE.md](ARCHITECTURE.md), and [SPECIFICATION.md](SPECIFICATION.md). Operational instructions are established here and in applicable scoped agent instructions.
-2. Use established terminology where available. Distinguish standard definitions, common conventions, and repository-defined rules. Do not invent citations or call local rules international standards.
-3. Keep English identifiers canonical; provide concise Chinese equivalents for glossary terms. Use consistent spelling and link related concepts rather than duplicate definitions.
-4. Use the templates for new entries and protocols; add substantial information rather than empty placeholders.
-5. Follow the naming and versioning protocols. External ecosystem conventions take precedence where required.
-6. Preserve existing user work. Do not rename/delete large sets of files, overwrite unrelated changes, commit, publish, or push without authorization.
-7. For changes, check internal relative links, consistency of terms, naming, and UTF-8 text. Report modified paths, checks performed, and unresolved decisions. Do not claim checks that were not run.
-8. Follow the [document layout](SPECIFICATION.md#document-layout). Put the fixed `Email` (`bojue.math@gmail.com`), the `MAJOR.MINOR.PATCH` `Version`, and the actual local modification date and time (`Last Updated`, `YYYY-MM-DD HH:mm:ss`) above the title in that order. Apply the [document revision rules](protocols/versioning.md#document-revision-version) on update. Replace date and time placeholders when copying templates.
-9. When creating or editing Markdown, apply the [Chinese writing and terminology rules](SPECIFICATION.md#中文写作与术语格式) to new or changed Chinese prose and the [GitHub Markdown and math rules](SPECIFICATION.md#github-markdown-与数学公式) to new or changed Markdown and formulas. Follow the same rules when working on this repository from another working directory.
+1. 进行结构调整前, 阅读 [README.md](README.md), [ARCHITECTURE.md](ARCHITECTURE.md) 和 [SPECIFICATION.md](SPECIFICATION.md). 操作指令以本文件及适用的作用域指令为准.
+2. 优先使用已有术语. 区分标准定义, 通用惯例和仓库自定规则. 禁止编造引用或将本仓库规则称为国际标准.
+3. 以英文标识符为准, 为词典术语提供简洁的中文对应词. 统一拼写, 通过链接关联相关概念, 避免重复定义.
+4. 新增词条和协议时使用相应模板, 填写实质内容, 避免只留空白占位项.
+5. 遵循命名和版本管理协议. 外部生态有明确约定时, 按其要求执行.
+6. 保留用户已有的工作. 未经授权, 禁止批量重命名或删除文件, 覆盖无关修改, 提交, 发布或推送.
+7. 修改后, 核对内部相对链接, 术语一致性, 命名和 UTF-8 编码. 报告修改的路径, 实际执行的检查和待决事项. 禁止声称执行过实际未运行的检查.
+8. 遵循[文档布局](SPECIFICATION.md#document-layout). 在标题上方依次填写固定邮箱 `Email` (`bojue.math@gmail.com`), 采用 `MAJOR.MINOR.PATCH` 格式的 `Version`, 以及记录实际修改时间的 `Last Updated` (当地时间, 格式为 `YYYY-MM-DD HH:mm:ss`). 更新文档时按[文档修订版本规则](protocols/versioning.md#document-revision-version)递增版本. 复制模板时替换日期和时间占位符.
+9. 创建或编辑 Markdown 时, 新增和改写的中文正文遵循[中文写作与术语格式](SPECIFICATION.md#中文写作与术语格式). Markdown 各级标题使用普通文本, 不用反引号包裹. 从其他工作目录处理本仓库时, 也遵循这些规则.
 
 ## 维护流程
 

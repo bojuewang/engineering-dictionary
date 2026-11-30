@@ -18,7 +18,7 @@ if ($Summary -match '[\r\n]') {
 $root = 'https://github.com/bojuewang/engineering-dictionary/blob/main'
 $externalGuide = '[Engineering Dictionary external project guide]' + "($root/README__agents.md#%E5%A4%96%E9%83%A8%E9%A1%B9%E7%9B%AE%E4%BD%BF%E7%94%A8)"
 $workflowRule = "- For Engineering Dictionary tasks, read this project's applicable instructions and follow the $externalGuide. Confirm the target checkout and acceptance criteria, perform the authorized changes here, and report the checks run and their results."
-$markdownRule = "- When creating or updating Markdown, follow the [Chinese writing and terminology rules]($root/SPECIFICATION.md#%E4%B8%AD%E6%96%87%E5%86%99%E4%BD%9C%E4%B8%8E%E6%9C%AF%E8%AF%AD%E6%A0%BC%E5%BC%8F) for Chinese prose and the [GitHub Markdown and math rules]($root/SPECIFICATION.md#github-markdown-%E4%B8%8E%E6%95%B0%E5%AD%A6%E5%85%AC%E5%BC%8F) for Markdown and formulas."
+$markdownRule = "- When creating or updating Markdown, follow the [Chinese writing and terminology rules]($root/SPECIFICATION.md#%E4%B8%AD%E6%96%87%E5%86%99%E4%BD%9C%E4%B8%8E%E6%9C%AF%E8%AF%AD%E6%A0%BC%E5%BC%8F) for Chinese prose and the [formula display rules]($root/SPECIFICATION.md#display) for formulas."
 $stamp = Get-Date -Format 'yyyy-MM-dd HH:mm:ss'
 $header = @"
 **Email:** bojue.math@gmail.com\
@@ -92,6 +92,10 @@ foreach ($name in $documents.Keys) {
         throw "Review the existing metadata in $name before running this script."
     }
     $body = $body.Substring($metadata.Length)
+    if ($name -eq 'AGENTS.md') {
+        $previousRule = $markdownRule.Replace('formula display rules', 'GitHub Markdown and math rules').Replace('#display) for formulas.', '#github-markdown-%E4%B8%8E%E6%95%B0%E5%AD%A6%E5%85%AC%E5%BC%8F) for Markdown and formulas.')
+        $body = $body.Replace($previousRule, $markdownRule)
+    }
     $section = switch ($name) {
         'README.md' { $template.Substring($template.IndexOf('```mermaid')) }
         default { $template.Substring($template.IndexOf("`n`n") + 2) }

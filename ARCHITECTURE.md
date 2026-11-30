@@ -1,8 +1,8 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.2\
-**Last Updated:** 2026-11-30 00:27:54
+**Version:** 1.0.3\
+**Last Updated:** 2026-11-30 14:38:58
 
-# `Architecture`
+# Architecture
 
 ```mermaid
 flowchart LR
@@ -12,13 +12,13 @@ flowchart LR
     templates["模板"] -->|遵循| spec["文档规范"]
 ```
 
-- [`dictionary/`](dictionary/) 保存权威定义、分类索引和关系。一个概念只定义一次，其他文档链接到词条。
-- [`protocols/`](protocols/) 保存工作规则。[`templates/`](templates/) 保存对应的可复制格式。
-- 根目录负责导航、维护与发布。实际用例或工具有明确需求时再独立存放。
+- [`dictionary/`](dictionary/) 保存权威定义, 分类索引和关系. 一个概念只定义一次, 其他文档链接到词条.
+- [`protocols/`](protocols/) 保存工作规则. [`templates/`](templates/) 保存对应的可复制格式.
+- 根目录负责导航, 维护与发布. 实际用例或工具有明确需求时再独立存放.
 
-移动词条时更新引用。词条与协议格式见 [`Specification`](SPECIFICATION.md)。
+移动词条时更新引用. 词条与协议格式见 [Specification](SPECIFICATION.md).
 
-## `Audience-oriented documentation architecture`
+## Audience-oriented documentation architecture
 
 [README.md](README.md) is the human entry point. [AGENTS.md](AGENTS.md) is the operational entry point for agents working in this repository. An agent in an external project starts at the target project's instruction file and follows its reference to the [external project guide](README__agents.md#外部项目使用). All three paths lead to shared sources and the same [work command workflow](README.md#工作命令).
 
