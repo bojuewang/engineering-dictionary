@@ -1,6 +1,6 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.3\
-**Last Updated:** 2026-11-29 11:16:36
+**Version:** 1.0.5\
+**Last Updated:** 2026-11-30 00:28:02
 
 # `Specification`
 
@@ -87,6 +87,7 @@ flowchart LR
 #### LaTeX 命令兼容性
 
 - 行内公式和独立公式中的除法一律用 `\frac{分子}{分母}` 表示, 不使用斜杠 `/` 或除号 `\div` 表示除法.
+- 行内公式和独立公式中的乘法通常用因子并置表示, 必要时用 `\,` 添加薄空格, 例如 `100\,f(x)`. 避免用程序代码中的星号 `*` 表示乘法.
 - 公式内使用显式 LaTeX 命令书写可能与 Markdown 语法冲突的符号. 星号下标写作 `h_{\ast}`, 以免裸星号被解析为强调标记.
 - 可伸缩花括号写作 `\left\lbrace ... \right\rbrace`, 范数写作 `\lVert ... \rVert`, 以免 Markdown 消耗标点前的反斜杠.
 - GitHub 发布版的行内和块公式都避免使用 `\operatorname`, 本仓库的 GitHub 预览曾拒绝该宏. 用 `\mathop{\mathrm{diag}}` 和 `\mathop{\mathrm{div}}` 保留直立字形和算子间距.
@@ -125,7 +126,7 @@ flowchart LR
 | 文档 | 受众 | 职责与信息所有权 |
 | --- | --- | --- |
 | [README.md](README.md) | 人类 | 项目描述与常用导航 |
-| [README__agents.md](README__agents.md) | 智能体 | 理解项目所需的背景、术语入口与阅读顺序 |
+| [README__agents.md](README__agents.md) | 外部项目智能体 | 查阅工程词典的接入方式和协议入口 |
 | [AGENTS.md](AGENTS.md) | 智能体 | 必须或允许执行的操作、约束与必读资料 |
 | [ARCHITECTURE.md](ARCHITECTURE.md) | 共享 | 结构、组成和导航关系 |
 | [SPECIFICATION.md](SPECIFICATION.md) | 共享 | 实现必须满足的要求与约束 |

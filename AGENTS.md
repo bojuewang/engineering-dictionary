@@ -1,22 +1,18 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.2\
-**Last Updated:** 2026-11-29 11:16:36
+**Version:** 1.0.3\
+**Last Updated:** 2026-11-30 00:27:54
 
-# Agent instructions
-
-## Scope
-
-These instructions apply throughout this repository unless a more specific instruction is explicitly established.
+# Internal AI agents instructions
 
 ## Work commands
 
-Start by reading [README__agents.md](README__agents.md) and the applicable scoped instructions. Follow the [README workflow](README.md#工作命令) for every work command. Confirm the target checkout, existing changes, deliverable, and acceptance criteria. Read the applicable rules, perform the authorized work in that checkout, and run the applicable checks. Report changed paths, observed results, and any acceptance conditions still unverified.
+Start by reading the applicable scoped instructions. Follow the [README workflow](README.md#工作命令) for every work command. Confirm the target checkout, existing changes, deliverable, and acceptance criteria. Read the applicable rules, perform the authorized work in that checkout, and run the applicable checks. Report changed paths, observed results, and any acceptance conditions still unverified.
 
-Use this entry point in local and remote sessions working on this repository. In another repository, start with that project's instructions and follow the [external project guide](README__agents.md#外部项目使用).
+Use this entry point in local and remote sessions working on this repository. Only agents working in another repository consult [README__agents.md](README__agents.md#外部项目使用), after reading the target project's instructions.
 
 ## Maintenance rules
 
-1. Before structural changes, read [README.md](README.md), [ARCHITECTURE.md](ARCHITECTURE.md), and [SPECIFICATION.md](SPECIFICATION.md). Read [README__agents.md](README__agents.md) for project context and navigation before working in this repository. Operational instructions are established here and in applicable scoped agent instructions.
+1. Before structural changes, read [README.md](README.md), [ARCHITECTURE.md](ARCHITECTURE.md), and [SPECIFICATION.md](SPECIFICATION.md). Operational instructions are established here and in applicable scoped agent instructions.
 2. Use established terminology where available. Distinguish standard definitions, common conventions, and repository-defined rules. Do not invent citations or call local rules international standards.
 3. Keep English identifiers canonical; provide concise Chinese equivalents for glossary terms. Use consistent spelling and link related concepts rather than duplicate definitions.
 4. Use the templates for new entries and protocols; add substantial information rather than empty placeholders.

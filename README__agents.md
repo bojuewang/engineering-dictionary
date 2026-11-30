@@ -1,10 +1,8 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.8\
-**Last Updated:** 2026-11-29 11:51:15
+**Version:** 1.0.9\
+**Last Updated:** 2026-11-30 00:30:36
 
-# Engineering Dictionary for AI agents
-
-本仓库为工程协作与研究提供双语术语、资源命名与版本协议，以及记录验收证据时可复用的结构。本文提供项目上下文和查找路径。操作要求见 [AGENTS.md](AGENTS.md)。
+# External AI agents instructions
 
 ## 外部项目使用
 
@@ -92,7 +90,6 @@ flowchart LR
     templates --> protocol["protocol.md"]
     governance --> architecture["ARCHITECTURE.md"]
     governance --> specification["SPECIFICATION.md"]
-    governance --> agents["AGENTS.md"]
     governance --> roadmap["ROADMAP.md"]
     governance --> changelog["CHANGELOG.md"]
     governance --> verification["VERIFICATION.md"]
@@ -101,7 +98,3 @@ flowchart LR
 ```
 
 箭头表示导航入口，连到同一层的分支可按任务选择。图例见[有向图约定](SPECIFICATION.md#directed-diagrams)。
-
-## 当前状态与限制
-
-初始公开基线、待发布改动及协议状态分别见[变更日志](CHANGELOG.md)和各协议的状态字段。真实任务试用、采用决定、许可证、兼容性承诺与维护职责仍见[路线图](ROADMAP.md)。已有证据及其覆盖边界见[核查记录](VERIFICATION.md)。
