@@ -1,10 +1,10 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.2\
-**Last Updated:** 2026-11-30 14:38:58
+**Version:** 1.0.6\
+**Last updated:** 2026-12-03
 
 # File naming protocol
 
-`Status` `Proposed`
+`Status` `Adopted`
 
 ## Scope
 
@@ -43,8 +43,7 @@ flowchart LR
 ## Exceptions
 
 - 外部工具规定的文件名或标识符形式优先, 例如 `.gitignore`, `.gitattributes` 和可导入的 Python 模块名. 第三方文件保留原名.
-- 根目录治理与导航文档采用以下明确例外: `README.md`, `AGENTS.md`, `ARCHITECTURE.md`, `SPECIFICATION.md`, `CHANGELOG.md`, `ROADMAP.md` 和 `VERIFICATION.md`.
-- 智能体上下文文档的根目录文件名固定为 `README__agents.md`. 其中 README 表示文档族, `agents` 表示目标受众, `.md` 表示 Markdown 格式, `__` 分隔两个语义字段. 此例外仅适用于这一精确拼写.
+- 本仓库根目录仅保留以下五份 Markdown 文件, 文件名按所列大小写书写: `AGENTS.md`, `README.md`, `INTEGRATION.md`, `TODO.md` 和 `VERSION.md`. 改变此结构须获用户明确授权. 支撑文档按职责归入子目录.
 - 对外分发文件可在主名末尾追加用 `__` 分隔的版本字段, 字段内允许使用句点. 例如, `engineering-dictionary__v1.0.0.zip` 的版本字段是 `v1.0.0`, 实际格式扩展名为 `.zip`.
 
 ## Examples

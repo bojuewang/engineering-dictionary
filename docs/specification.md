@@ -1,6 +1,6 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.8\
-**Last Updated:** 2026-11-30 14:39:32
+**Version:** 1.1.3\
+**Last updated:** 2026-12-03
 
 # Specification
 
@@ -15,15 +15,15 @@ flowchart LR
 
 ### Dictionary entries
 
-每个概念只有一个权威词条. 依次写英文二级标题, `Chinese equivalent` 和中文定义, 并在分类索引登记一次. 用 `Related terms` 链接有用的关联. 显式关系使用约定的名称和方向. [词条模板](templates/term.md) · [分类索引](dictionary/taxonomy.md) · [关系](dictionary/semantic-relationships.md)
+每个概念只有一个权威词条. 依次写英文二级标题, `Chinese equivalent` 和中文定义, 并在分类索引登记一次. 用 `Related terms` 链接有用的关联. 显式关系使用约定的名称和方向. [词条模板](../templates/term.md) · [分类索引](../dictionary/taxonomy.md) · [关系](../dictionary/semantic-relationships.md)
 
 ### Protocols
 
-按模板记录状态, 范围, 规则, 例外, 示例和核查方式. 维护者审核后可由 `Proposed` 改为 `Adopted`. 标为 `Deprecated` 时说明原因, 附上已有的替代方案. [协议模板](templates/protocol.md)
+按模板记录状态, 范围, 规则, 例外, 示例和核查方式. 维护者审核后可由 `Proposed` 改为 `Adopted`. 标为 `Deprecated` 时说明原因, 附上已有的替代方案. [协议模板](../templates/protocol.md)
 
 ### Repository content
 
-引用外部标准时注明来源. 文本用 UTF-8, 内部链接用大小写准确的相对路径. 命名遵循协议及其例外. 提交前实际核对链接, 编码和命名. [文件命名](protocols/file-naming.md) · [目录命名](protocols/directory-naming.md)
+引用外部标准时注明来源. 文本用 UTF-8, 内部链接用大小写准确的相对路径. 命名遵循协议及其例外. 提交前实际核对链接, 编码和命名. [文件命名](../protocols/file-naming.md) · [目录命名](../protocols/directory-naming.md)
 
 ### Directed diagrams
 
@@ -33,17 +33,19 @@ flowchart LR
 
 ### Document layout
 
-本仓库的 Markdown 文档在标题之前的左上角依次放置以下三行, 加粗字段名. 分页输出在每页左上角重复相同的页首. 合并到术语表的词条沿用术语表的页首.
+本仓库的 Markdown 文档在标题之前依次放置以下三行, 加粗字段名. 合并到术语表的词条沿用术语表的元数据. 分页导出时, 共享模板读取源文档的三个字段, 在第一页左上角排版一次, 并在每页右上角生成页码. [文档元数据与分页协议](../AGENTS.md#文档元数据与分页协议)
 
 ```markdown
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.0\
-**Last Updated:** 2026-11-29 11:16:36
+**Version:** 1.0.2\
+**Last updated:** 2026-12-01
 ```
 
 - `Email` 固定为 `bojue.math@gmail.com`.
-- `Version` 使用 `MAJOR.MINOR.PATCH` 数字格式, 从 `1.0.0` 开始. 各字段按本仓库的[文档修订版本规则](protocols/versioning.md#document-revision-version)递增.
-- `Last Updated` 记录文档实际最后修改的当地日期和时间, 采用仓库约定 `YYYY-MM-DD HH:mm:ss`. 时间使用 24 小时制, 精确到秒. 例如 `2026-11-28 09:15:42`. 复制模板时, 将占位符替换为实际日期和小时.
+- `Version` 使用 `MAJOR.MINOR.PATCH` 数字格式, 从 `1.0.0` 开始. 各字段按本仓库的[文档修订版本规则](../protocols/versioning.md#document-revision-version)递增.
+- `Last updated` 记录文档实际最后修改的当地日期, 格式为 `YYYY-MM-DD`. 复制模板时填写新文档的实际修订日期.
+
+分页模板应使用渲染器计算当前页码和总页数. LaTeX 可在共用页式中使用页计数和末页引用, 并运行至引用解析完成. Word 可在首页与后续页页眉使用 `PAGE` 和 `NUMPAGES` 字段, 生成 PDF 前更新字段. PDF 应由符合协议的源模板或生成器直接生成.
 
 ### 中文写作与术语格式
 
@@ -118,17 +120,17 @@ flowchart LR
 
 | 文档 | 受众 | 职责与信息所有权 |
 | --- | --- | --- |
-| [README.md](README.md) | 人类 | 项目描述与常用导航 |
-| [README__agents.md](README__agents.md) | 外部项目智能体 | 查阅工程词典的接入方式和协议入口 |
-| [AGENTS.md](AGENTS.md) | 智能体 | 必须或允许执行的操作, 约束与必读资料 |
-| [ARCHITECTURE.md](ARCHITECTURE.md) | 共享 | 结构, 组成和导航关系 |
-| [SPECIFICATION.md](SPECIFICATION.md) | 共享 | 实现必须满足的要求与约束 |
-| [VERIFICATION.md](VERIFICATION.md) | 共享 | 核查结果及支持结论的证据 |
-| [ROADMAP.md](ROADMAP.md) | 共享 | 计划与待决事项 |
-| [CHANGELOG.md](CHANGELOG.md) | 共享 | 已记录的变更 |
+| [README.md](../README.md) | 人类 | 项目描述与常用导航 |
+| [INTEGRATION.md](../INTEGRATION.md) | 外部项目智能体 | 对外提供的资源, 接入规则与核查方式 |
+| [AGENTS.md](../AGENTS.md) | 本仓库智能体 | 必须或允许执行的操作, 约束与必读资料 |
+| [architecture.md](architecture.md) | 共享 | 结构, 组成和导航关系 |
+| [specification.md](specification.md) | 共享 | 实现必须满足的要求与约束 |
+| [validation/verification.md](validation/verification.md) | 共享 | 核查结果及支持结论的证据 |
+| [TODO.md](../TODO.md) | 维护者 | 当前工作状态, 计划与待决事项 |
+| [VERSION.md](../VERSION.md) | 共享 | 版本, 里程碑与已完成的变更 |
 
-- 首页在简介后放置阅读路径图和普通链接. 箭头表示导航. 智能体入口必须直接链接上下文文档, 上下文与首页均应提供共享来源的入口.
-- 核查人类首页, 本仓库智能体入口和外部项目智能体入口时, 逐条走通[工作命令](README.md#工作命令)的规则读取, 实际操作和结果核查. 对外部项目, 检查目标项目的 `AGENTS.md` 是否引用[外部项目使用](README__agents.md#外部项目使用), 并确认执行环境可以读取引用版本.
-- 独立上下文采用精确拼写的 `README__agents.md`, 参见[文件命名例外](protocols/file-naming.md#exceptions).
+- 首页在简介后放置阅读路径图和普通链接. 图和正文区分必读顺序, 按需查阅和普通导航. 必读顺序应无环. 首页直接链接内部指令和对外接入协议, 三个入口均应提供通往共享资料的路径.
+- 核查人类首页, 本仓库智能体入口和外部项目智能体入口时, 逐条走通[工作命令](../README.md#工作命令)的规则读取, 实际操作和结果核查. 对外部项目, 检查智能体能否从目标项目的指令和工程词典首页定位 [INTEGRATION.md](../INTEGRATION.md), 并确认执行环境可以读取所采用的修订版.
+- 对外接入协议采用精确拼写的 `INTEGRATION.md`, 参见[文件命名例外](../protocols/file-naming.md#exceptions).
 - 每项定义, 规则或证据由其负责的文档维护. 其他文档用简短摘要和相对链接引用. 修改时核对相关摘要, 链接和证据, 避免多处文本产生不同结论.
-- 核查文件名, 角色边界, 智能体入口, 链接及锚点, 图的语法与导航方向, 以及结论能否追溯到证据. 记录检查方式, 结果和覆盖限制. [文档架构协议](protocols/documentation-architecture.md)
+- 核查文件名, 角色边界, 智能体入口, 链接及锚点, 图的语法与导航方向, 以及结论能否追溯到证据. 记录检查方式, 结果和覆盖限制. [文档架构协议](../protocols/documentation-architecture.md)

@@ -1,6 +1,6 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.2\
-**Last Updated:** 2026-11-30 14:39:14
+**Version:** 1.0.4\
+**Last updated:** 2026-12-03
 
 # Term template
 
@@ -12,7 +12,7 @@ flowchart LR
     definition --> index["分类索引登记"]
 ```
 
-将以下结构复制到术语表, 并替换示例字段值和定义. [Engineering terms](../dictionary/engineering-terms.md) · [Specification](../SPECIFICATION.md#dictionary-entries)
+将以下结构复制到术语表, 并替换示例字段值和定义. [Engineering terms](../dictionary/engineering-terms.md) · [Specification](../docs/specification.md#dictionary-entries)
 
 ```markdown
 ## [Canonical English term]

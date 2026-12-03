@@ -1,6 +1,6 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.2\
-**Last Updated:** 2026-11-30 14:39:14
+**Version:** 1.0.4\
+**Last updated:** 2026-12-03
 
 # Protocol name
 
@@ -8,7 +8,7 @@
 
 将标题替换为英文协议名称. 状态使用 `Proposed`, `Adopted` 或 `Deprecated` 中与实际情况对应的一个值.
 
-按[文档排版规范](../SPECIFICATION.md#document-layout)将新文档的 `Version` 设为 `1.0.0`, 并填写实际修改的当地日期和时间.
+按[文档排版规范](../docs/specification.md#document-layout)将新文档的 `Version` 设为 `1.0.0`, 并填写实际修改的当地日期.
 
 ```mermaid
 flowchart LR
@@ -25,7 +25,7 @@ flowchart LR
 
 ## Rules
 
-依据[规范](../SPECIFICATION.md)说明要求, 建议和可选项. 注明规则来自本仓库约定, 通行做法或可核实的外部标准.
+依据[规范](../docs/specification.md)说明要求, 建议和可选项. 注明规则来自本仓库约定, 通行做法或可核实的外部标准.
 
 ## Exceptions
 

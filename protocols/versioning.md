@@ -1,10 +1,10 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.3\
-**Last Updated:** 2026-11-30 14:38:58
+**Version:** 1.0.6\
+**Last updated:** 2026-12-03
 
 # Versioning protocol
 
-`Status` `Proposed`
+`Status` `Adopted`
 
 ## Scope
 
@@ -28,11 +28,11 @@ flowchart LR
 
 文档首次记录版本时使用 `1.0.0`. 版本采用 `MAJOR.MINOR.PATCH` 数字格式. `MAJOR` 为不补零的十进制整数, `MINOR` 和 `PATCH` 各为一位十进制数字 (`0` 至 `9`) . 文档页首省略 `v` 前缀.
 
-每次更新文档时, 将 `PATCH` 加 `1`, 并用实际修改的当地日期和时间更新 `Last Updated`. `PATCH` 满 `10` 时归零, `MINOR` 加 `1`. `MINOR` 满 `10` 时也归零, `MAJOR` 加 `1`. 同一天内多次更新时, 每次都递增一次.
+每次更新文档时, 将 `PATCH` 加 `1`, 并用实际修改的当地日期更新 `Last updated`. `PATCH` 满 `10` 时归零, `MINOR` 加 `1`. `MINOR` 满 `10` 时也归零, `MAJOR` 加 `1`. 同一天内多次更新时, 每次都递增一次.
 
 例如, `v5.6.2 → v5.6.3`, `v5.6.9 → v5.7.0`, `v5.9.9 → v6.0.0`.
 
-查阅具体修订时结合 `Last Updated` 和 Git 修订历史. 该版本号用于[文档页首](../SPECIFICATION.md#document-layout), 发布标签仍遵循本协议的发布规则.
+查阅具体修订时结合 `Last updated` 和 Git 修订历史. 该版本号用于[文档页首](../docs/specification.md#document-layout), 发布标签仍遵循本协议的发布规则.
 
 ## Exceptions
 
@@ -53,4 +53,4 @@ flowchart LR
 
 核对发布标签指向预期的 Git 提交, 存档标识能追溯到对应版本, 按日期索引的记录日期有效. 发布前确认已获授权, 并在使用兼容性版本规则时核对已声明的接口和实际变更.
 
-执行文档更新任务时, 比对改动前后的修订版本, 并核对页首记录的实际修改时间. [工作命令](../README.md#工作命令)
+执行文档更新任务时, 比对改动前后的修订版本, 并核对页首记录的实际修改日期. [工作命令](../README.md#工作命令)

@@ -1,10 +1,10 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.2\
-**Last Updated:** 2026-11-30 14:38:58
+**Version:** 1.0.5\
+**Last updated:** 2026-12-03
 
 # Naming conventions
 
-`Status` `Proposed`
+`Status` `Adopted`
 
 作者邮箱 `bojue.math@gmail.com`
 
@@ -32,7 +32,7 @@ flowchart LR
 
 路径及发布规则分别见 [File naming](file-naming.md), [Directory naming](directory-naming.md) 和 [Versioning](versioning.md).
 
-文档需要标明受众时, 可按[文件命名协议](file-naming.md#exceptions)使用已登记的限定字段. `__` 分隔文档族与受众.
+仓库根目录的入口文档沿用[文件命名协议](file-naming.md#exceptions)登记的固定名称.
 
 ## Exceptions
 
@@ -47,7 +47,7 @@ flowchart LR
 | 智能体与会话 | `Document reviewer`, `Review naming protocol` | `Agent 1`, `Untitled` 作为长期引用 |
 | 实验, 数据及证书 | `experiments/001/results.csv`, `equations__certificate.json` | `experiments/experiment-001/experiment-001-results.csv`, `certificate-final.json` |
 | 人类项目入口 | `README.md` | 把维护操作集中写入首页 |
-| 智能体项目上下文 | `README__agents.md` | `README-agents.md` |
+| 对外接入协议 | `INTEGRATION.md` | 按受众为 `README.md` 添加后缀 |
 | 智能体操作指令 | `AGENTS.md` | 用上下文文档代替标准指令入口 |
 
 ## Verification
@@ -65,7 +65,7 @@ flowchart LR
 | 写法 | 示例 | 何时用 |
 | --- | --- | --- |
 | `kebab-case` | `sensor-readings.csv`, `data-processing/` | 本仓库普通文件和目录默认使用小写, 单词间用连字符.  |
-| 固定大写名称 | `README.md`, `AGENTS.md` | 沿用约定的文件名.  |
+| 固定大写名称 | `README.md`, `AGENTS.md`, `INTEGRATION.md` | 沿用约定的文件名.  |
 | `snake_case` | `load_data.py`, `load_data()` | 可用于遵循这种惯例的源码模块, 变量或函数.  |
 | `camelCase` / `PascalCase` | `loadData()` / `DataLoader` | 前者首词小写, 后者每个词的首字母大写. 具体用在什么对象上由语言和项目决定.  |
 

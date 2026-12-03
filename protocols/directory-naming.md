@@ -1,10 +1,10 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.2\
-**Last Updated:** 2026-11-30 14:38:58
+**Version:** 1.0.4\
+**Last updated:** 2026-12-03
 
 # Directory naming protocol
 
-`Status` `Proposed`
+`Status` `Adopted`
 
 ## Scope
 
