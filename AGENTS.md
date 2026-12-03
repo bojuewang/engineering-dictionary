@@ -1,6 +1,6 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.1.0\
-**Last updated:** 2026-12-03
+**Version:** 1.1.2\
+**Last updated:** 2026-12-03 12:01:07
 
 # 内部 AI 智能体指令
 
