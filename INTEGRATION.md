@@ -1,5 +1,5 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.1.4\
+**Version:** 1.1.5\
 **Last updated:** 2026-12-03
 
 # Engineering Dictionary integration
@@ -65,10 +65,10 @@
 
 ### 可选的 PowerShell 脚本
 
-需要手动运行脚本时, 在其他项目的根目录运行初始化脚本, 如需新建 `README.md`, 用 `-Summary` 传入一句项目简介. `-Target` 默认为当前目录, 也可以指定一个已存在的项目根目录. [初始化脚本](scripts/init-project-docs.ps1)
+从工程词典检出运行初始化脚本, 将脚本路径赋给 `$initializerPath`. 使用默认参数时, 脚本从同一目录读取配置文件. 在目标项目的根目录执行下列命令. 如需新建 `README.md`, 用 `-Summary` 传入一句项目简介. 也可用 `-Target` 指定已存在的目标项目目录. [初始化脚本](scripts/init-project-docs.ps1) · [默认配置](scripts/project-docs-defaults.psd1)
 
 ```powershell
-& "$env:USERPROFILE\engineering-dictionary\scripts\init-project-docs.ps1" -Summary '记录各主题的数学读书笔记。'
+& $initializerPath -Summary '记录各主题的数学读书笔记.'
 ```
 
 脚本按仓库约定的大小写生成 `README.md`, `AGENTS.md` 和 `INTEGRATION.md`, 填写初始版本和当地日期, 并加入相对导航链接和外部项目入口. 对于已有项目, 在项目根目录运行同一个脚本. 现有 `README.md` 时可省略 `-Summary`. 脚本保留原有正文, 补齐页首, 导航和协议引用, 并按照修订规则更新实际改动的文档. 若原有规则与工程词典冲突, 例如仍按日期更新修订版本, 请审查并移除过时条款.

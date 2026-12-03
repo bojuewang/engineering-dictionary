@@ -29,7 +29,17 @@ foreach ($relativePath in ($paths | Sort-Object -Unique -CaseSensitive)) {
     foreach ($parseError in $parseErrors) {
         $issues.Add(('{0}:{1}: {2}' -f $relativePath, $parseError.Extent.StartLineNumber, $parseError.Message))
     }
+    $pendingTokens = [Collections.Generic.Queue[Management.Automation.Language.Token]]::new()
     foreach ($token in $tokens) {
+        $pendingTokens.Enqueue($token)
+    }
+    while ($pendingTokens.Count) {
+        $token = $pendingTokens.Dequeue()
+        if ($token -is [Management.Automation.Language.StringExpandableToken]) {
+            foreach ($nestedToken in $token.NestedTokens) {
+                $pendingTokens.Enqueue($nestedToken)
+            }
+        }
         $location = '{0}:{1}' -f $relativePath, $token.Extent.StartLineNumber
         if ($token.Kind -eq 'Comment') {
             $shebang = $token.Extent.StartOffset -eq 0 -and $token.Text.StartsWith('#!/')

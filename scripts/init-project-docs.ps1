@@ -7,17 +7,26 @@ param(
 
     [ValidateScript({ $_.IsAbsoluteUri -and $_.Scheme -in 'https', 'http' -and
         !$_.UserInfo -and !$_.Query -and !$_.Fragment })]
-    [uri]$DictionaryBaseUri = 'https://github.com/bojuewang/engineering-dictionary/blob/main',
+    [uri]$DictionaryBaseUri,
 
     [ValidateScript({ $_.IsAbsoluteUri -and $_.Scheme -in 'https', 'http' -and
         !$_.UserInfo -and !$_.Query -and !$_.Fragment })]
     [uri]$PreviousDictionaryBaseUri,
 
     [ValidatePattern('^[^\s@\\]+@[^\s@\\]+$')]
-    [string]$Email = 'bojue.math@gmail.com'
+    [string]$Email
 )
 
 $ErrorActionPreference = 'Stop'
+if (!$PSBoundParameters.ContainsKey('DictionaryBaseUri') -or !$PSBoundParameters.ContainsKey('Email')) {
+    $defaults = Import-PowerShellDataFile -LiteralPath (Join-Path $PSScriptRoot 'project-docs-defaults.psd1')
+    if (!$PSBoundParameters.ContainsKey('DictionaryBaseUri')) {
+        $DictionaryBaseUri = $defaults.DictionaryBaseUri
+    }
+    if (!$PSBoundParameters.ContainsKey('Email')) {
+        $Email = $defaults.Email
+    }
+}
 $directory = Get-Item -LiteralPath $Target
 if ($directory -isnot [IO.DirectoryInfo]) {
     throw 'Target must be an existing filesystem directory.'

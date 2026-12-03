@@ -1,5 +1,5 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.5\
+**Version:** 1.0.6\
 **Last updated:** 2026-12-03
 
 # Naming conventions
@@ -93,4 +93,4 @@ flowchart LR
 | 日期和编号 | `2026-11-26__meeting.md`, `experiment-001.json` | 日期表示记录所属日期, `001` 是定宽编号.  |
 | 版本后缀 | `engineering-dictionary__v1.0.0.zip` | `v1.0.0` 标识分发版本, `.zip` 说明归档格式.  |
 
-**练习. ** 实验 `001` 的清洗结果是一张 CSV 表. 可以命名为 `experiments/001/sensor-readings__cleaned.csv`. 目录已给出实验编号, 文件名只需说明内容和处理阶段.
+**练习.** 实验 `001` 的清洗结果是一张 CSV 表. 可以命名为 `experiments/001/sensor-readings__cleaned.csv`. 目录已给出实验编号, 文件名只需说明内容和处理阶段.

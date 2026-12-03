@@ -1,6 +1,6 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.1.2\
-**Last updated:** 2026-12-03 12:01:07
+**Version:** 1.1.3\
+**Last updated:** 2026-12-03
 
 # 内部 AI 智能体指令
 
@@ -22,10 +22,9 @@
 - Before consuming, importing, referencing, or integrating resources from another repository, agents MUST locate and read that repository's `INTEGRATION.md`.
 - If the integration contract is missing or inaccessible, report this limitation before proceeding with integration.
 
-
 ## 维护规则
 
-1. 进行结构调整前, 阅读 [README.md](README.md), [ARCHITECTURE.md](docs/architecture.md) 和 [SPECIFICATION.md](docs/specification.md). 操作指令以本文件及适用的作用域指令为准.
+1. 进行结构调整前, 阅读 [README.md](README.md), [architecture.md](docs/architecture.md) 和 [specification.md](docs/specification.md). 操作指令以本文件及适用的作用域指令为准.
 2. 优先使用已有术语. 区分标准定义, 通用惯例和仓库自定规则. 禁止编造引用或将本仓库规则称为国际标准.
 3. 以英文标识符为准, 为词典术语提供简洁的中文对应词. 统一拼写, 通过链接关联相关概念, 避免重复定义.
 4. 新增词条和协议时使用相应模板, 填写实质内容, 避免只留空白占位项.
