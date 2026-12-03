@@ -1,6 +1,6 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.1.5\
-**Last updated:** 2026-12-03
+**Version:** 1.1.7\
+**Last updated:** 2026-12-03 12:13:40
 
 # Engineering Dictionary
 
@@ -16,19 +16,11 @@ flowchart LR
     overview -->|导航| instructions
     overview -->|导航| guide
 
-    subgraph shared["Shared Source of Truth"]
-        direction TB
-        architecture["docs/architecture.md"]
-        specification["docs/specification.md"]
-        verification["docs/validation/verification.md"]
-        roadmap["TODO.md"]
-        changelog["VERSION.md"]
-        knowledge["Project Knowledge & Artifacts"]
-    end
+    shared["Shared Source of Truth<br/>docs/architecture.md<br/>docs/specification.md<br/>docs/validation/verification.md<br/>TODO.md<br/>VERSION.md<br/>Project Knowledge & Artifacts"]
 
-    overview --> shared
-    instructions --> shared
-    guide --> shared
+    overview -->|导航| shared
+    instructions -->|按需查阅| shared
+    guide -->|按需查阅| shared
 ```
 
 「必读」标记使用资源前必须完成的阅读, 「按需查阅」由任务决定, 「导航」用于定位文档. 内部和外部按工作所在的仓库区分. 远程智能体在工程词典的检出副本中工作时, 同样读取本仓库的 `AGENTS.md`.
@@ -48,6 +40,8 @@ flowchart LR
 3. **验收并留证.** 例如, 要求每个交易日恰好一条记录, 就核对日期集合并检查重复值, 保存检查结果. [Verification](dictionary/engineering-terms.md#verification) · [Evidence](dictionary/engineering-terms.md#evidence)
 
 ## 工作命令
+
+本仓库智能体的操作顺序见[维护流程图](AGENTS.md#维护流程).
 
 本仓库的目录约束与跨仓库只读规则见[本仓库的组织与封装](protocols/documentation-architecture.md#本仓库的组织与封装).
 

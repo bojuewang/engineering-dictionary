@@ -1,6 +1,6 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.1.3\
-**Last updated:** 2026-12-03
+**Version:** 1.1.6\
+**Last updated:** 2026-12-03 12:13:05
 
 # 内部 AI 智能体指令
 
@@ -54,8 +54,11 @@
 ## 维护流程
 
 ```mermaid
-flowchart LR
-    read["查阅仓库规则"] --> edit["修改并保留用户工作"]
-    edit --> check["核对链接、术语、命名与编码"]
-    check --> report["报告改动与检查结果"]
+flowchart TB
+    read["读取目标仓库入口及适用的作用域指令"] --> scope["确认目标, 任务, 交付物和验收条件"]
+    scope --> checkout["确认检出目录和已有修改"]
+    checkout --> rules["查阅任务适用规则"]
+    rules --> edit["执行获授权的修改并保留已有工作"]
+    edit --> check["运行适用检查并核对验收条件"]
+    check --> report["报告改动路径, 检查结果和未验证事项"]
 ```

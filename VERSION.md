@@ -1,6 +1,6 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.8\
-**Last updated:** 2026-12-03
+**Version:** 1.0.9\
+**Last updated:** 2026-12-03 12:13:40
 
 # Changelog
 
@@ -34,7 +34,7 @@
 
 ```mermaid
 flowchart LR
-    base["v0.1.0 公开基线"] --> next["Unreleased 有向图与文档架构"]
+    base["v0.1.0 公开基线"] --> next["Unreleased<br/>有向图与文档架构"]
 ```
 
 ## 2026-12-03 文档结构迁移
