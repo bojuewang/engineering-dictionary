@@ -44,7 +44,7 @@ $externalGuide = "[Engineering Dictionary external project guide]($dictionaryRoo
 $legacyGuide = $externalGuide.Replace('/INTEGRATION.md#', '/README__agents.md#')
 $workflowRule = "- For Engineering Dictionary tasks, read this project's applicable instructions and follow the $externalGuide. Confirm the target checkout and acceptance criteria, perform the authorized changes here, and report the checks run and their results."
 $markdownRule = "- When creating or updating Markdown, follow the [Chinese writing and terminology rules]($dictionaryRoot/docs/specification.md#%E4%B8%AD%E6%96%87%E5%86%99%E4%BD%9C%E4%B8%8E%E6%9C%AF%E8%AF%AD%E6%A0%BC%E5%BC%8F) for Chinese prose and the [formula display rules]($dictionaryRoot/docs/specification.md#display) for formulas."
-$revisionDate = (Get-Date).ToString('yyyy-MM-dd', [Globalization.CultureInfo]::InvariantCulture)
+$revisionDate = (Get-Date).ToString('yyyy-MM-dd HH:mm:ss', [Globalization.CultureInfo]::InvariantCulture)
 $dateField = 'Last updated'
 function New-DocumentHeader([string]$Version, [string]$Date = $revisionDate) {
     "$emailLine`n**Version:** $Version\`n**${dateField}:** $Date"
@@ -94,7 +94,7 @@ foreach ($name in $documents.Keys) {
 
 $utf8 = [Text.UTF8Encoding]::new($false, $true)
 $changes = [ordered]@{}
-$headerPattern = '\A\*\*Email:\*\* [^\n]*\n\*\*Version:\*\* (0|[1-9][0-9]*)\.([0-9])\.([0-9])\\?\n\*\*(?:Last Updated|Last updated):\*\* ([0-9]{4}-[0-9]{2}-[0-9]{2})(?: [0-9]{2}:[0-9]{2}:[0-9]{2})?\n(?:\n)?'
+$headerPattern = '\A\*\*Email:\*\* [^\n]*\n\*\*Version:\*\* (0|[1-9][0-9]*)\.([0-9])\.([0-9])\\?\n\*\*(?:Last Updated|Last updated):\*\* ([0-9]{4}-[0-9]{2}-[0-9]{2}(?: [0-9]{2}:[0-9]{2}:[0-9]{2})?)\n(?:\n)?'
 foreach ($name in $documents.Keys) {
     $path = Join-Path $directory.FullName $name
     $template = $documents[$name] -replace '\r\n', "`n"

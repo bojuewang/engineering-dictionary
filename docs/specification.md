@@ -1,6 +1,6 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.1.3\
-**Last updated:** 2026-12-03
+**Version:** 1.1.4\
+**Last updated:** 2026-12-03 12:04:47
 
 # Specification
 
@@ -38,12 +38,12 @@ flowchart LR
 ```markdown
 **Email:** bojue.math@gmail.com\
 **Version:** 1.0.2\
-**Last updated:** 2026-12-01
+**Last updated:** 2026-12-01 14:30:45
 ```
 
 - `Email` 固定为 `bojue.math@gmail.com`.
 - `Version` 使用 `MAJOR.MINOR.PATCH` 数字格式, 从 `1.0.0` 开始. 各字段按本仓库的[文档修订版本规则](../protocols/versioning.md#document-revision-version)递增.
-- `Last updated` 记录文档实际最后修改的当地日期, 格式为 `YYYY-MM-DD`. 复制模板时填写新文档的实际修订日期.
+- `Last updated` 记录文档实际最后修改的当地日期和时间, 格式为 `YYYY-MM-DD HH:mm:ss`, 使用 24 小时制. 复制模板时填写新文档的实际修订日期和时间.
 
 分页模板应使用渲染器计算当前页码和总页数. LaTeX 可在共用页式中使用页计数和末页引用, 并运行至引用解析完成. Word 可在首页与后续页页眉使用 `PAGE` 和 `NUMPAGES` 字段, 生成 PDF 前更新字段. PDF 应由符合协议的源模板或生成器直接生成.
 
