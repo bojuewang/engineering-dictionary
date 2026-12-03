@@ -1,6 +1,6 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.6\
-**Last updated:** 2026-12-03
+**Version:** 1.0.7\
+**Last updated:** 2026-12-03 12:32:41
 
 # File naming protocol
 
@@ -43,7 +43,7 @@ flowchart LR
 ## Exceptions
 
 - 外部工具规定的文件名或标识符形式优先, 例如 `.gitignore`, `.gitattributes` 和可导入的 Python 模块名. 第三方文件保留原名.
-- 本仓库根目录仅保留以下五份 Markdown 文件, 文件名按所列大小写书写: `AGENTS.md`, `README.md`, `INTEGRATION.md`, `TODO.md` 和 `VERSION.md`. 改变此结构须获用户明确授权. 支撑文档按职责归入子目录.
+- 本仓库根目录仅保留以下三份 Markdown 文件, 文件名按所列大小写书写: `AGENTS.md`, `README.md` 和 `INTEGRATION.md`. 改变此结构须获用户明确授权. 支撑文档按职责归入子目录.
 - 对外分发文件可在主名末尾追加用 `__` 分隔的版本字段, 字段内允许使用句点. 例如, `engineering-dictionary__v1.0.0.zip` 的版本字段是 `v1.0.0`, 实际格式扩展名为 `.zip`.
 
 ## Examples

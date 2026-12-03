@@ -1,6 +1,6 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.1.4\
-**Last updated:** 2026-12-03 12:04:47
+**Version:** 1.1.5\
+**Last updated:** 2026-12-03 12:32:41
 
 # Specification
 
@@ -126,8 +126,6 @@ flowchart LR
 | [architecture.md](architecture.md) | 共享 | 结构, 组成和导航关系 |
 | [specification.md](specification.md) | 共享 | 实现必须满足的要求与约束 |
 | [validation/verification.md](validation/verification.md) | 共享 | 核查结果及支持结论的证据 |
-| [TODO.md](../TODO.md) | 维护者 | 当前工作状态, 计划与待决事项 |
-| [VERSION.md](../VERSION.md) | 共享 | 版本, 里程碑与已完成的变更 |
 
 - 首页在简介后放置阅读路径图和普通链接. 图和正文区分必读顺序, 按需查阅和普通导航. 必读顺序应无环. 首页直接链接内部指令和对外接入协议, 三个入口均应提供通往共享资料的路径.
 - 核查人类首页, 本仓库智能体入口和外部项目智能体入口时, 逐条走通[工作命令](../README.md#工作命令)的规则读取, 实际操作和结果核查. 对外部项目, 检查智能体能否从目标项目的指令和工程词典首页定位 [INTEGRATION.md](../INTEGRATION.md), 并确认执行环境可以读取所采用的修订版.

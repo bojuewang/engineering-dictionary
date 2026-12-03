@@ -1,6 +1,6 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.1.7\
-**Last updated:** 2026-12-03 12:13:40
+**Version:** 1.1.8\
+**Last updated:** 2026-12-03 12:32:41
 
 # Engineering Dictionary
 
@@ -16,7 +16,7 @@ flowchart LR
     overview -->|导航| instructions
     overview -->|导航| guide
 
-    shared["Shared Source of Truth<br/>docs/architecture.md<br/>docs/specification.md<br/>docs/validation/verification.md<br/>TODO.md<br/>VERSION.md<br/>Project Knowledge & Artifacts"]
+    shared["Shared Source of Truth<br/>docs/architecture.md<br/>docs/specification.md<br/>docs/validation/verification.md<br/>Project Knowledge & Artifacts"]
 
     overview -->|导航| shared
     instructions -->|按需查阅| shared
@@ -29,7 +29,7 @@ flowchart LR
 2. **内部 AI 智能体**在工程词典仓库内工作时, 先读本仓库根目录的 `AGENTS.md`, 查阅适用的作用域指令, 并按本页的「工作命令」执行和核查. 本仓库的 `INTEGRATION.md` 仅在接入任务需要时查阅. [`AGENTS.md`](AGENTS.md) · [工作命令](#工作命令)
 3. **外部 AI 智能体**在其他项目中使用工程词典时, 先读目标项目的 `AGENTS.md`, 使用工程词典资源前阅读工程词典的 `INTEGRATION.md`, 并按任务查阅所采用版本的规范和协议. 首次接入时, 可以随任务附上该节的路径或链接. [INTEGRATION.md](INTEGRATION.md) · [按任务查阅协议](INTEGRATION.md#按任务查阅协议)
 
-架构, 规范与历史核查记录位于 `docs/`. 术语, 协议, 模板与初始化脚本分别位于 `dictionary/`, `protocols/`, `templates/` 和 `scripts/`. 根目录提供项目入口, 待办与版本记录. [架构](docs/architecture.md) · [规范](docs/specification.md) · [验证证据](docs/validation/verification.md) · [待办](TODO.md) · [版本记录](VERSION.md)
+架构, 规范与历史核查记录位于 `docs/`. 术语, 协议, 模板与初始化脚本分别位于 `dictionary/`, `protocols/`, `templates/` 和 `scripts/`. 根目录提供项目入口. [架构](docs/architecture.md) · [规范](docs/specification.md) · [验证证据](docs/validation/verification.md)
 
 [项目文档初始化脚本](scripts/init-project-docs.ps1)可在现有项目中建立文档入口. [使用说明](INTEGRATION.md#可选的-powershell-脚本)
 

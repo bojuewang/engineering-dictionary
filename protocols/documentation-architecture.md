@@ -1,6 +1,6 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.8\
-**Last updated:** 2026-12-03
+**Version:** 1.0.9\
+**Last updated:** 2026-12-03 12:32:41
 
 # Documentation architecture protocol
 
@@ -20,7 +20,7 @@
 ### 本仓库的组织与封装
 
 - 本仓库根目录的 Markdown 文件遵循[文件命名协议](file-naming.md#exceptions). 支撑文档按职责置于子目录, 保留嵌套的智能体指令及其作用域.
-- 内部工作先读取根目录的 `AGENTS.md` 及适用的作用域指令. 规划或继续工作时查阅 [TODO.md](../TODO.md), 需要历史或兼容性信息时查阅 [VERSION.md](../VERSION.md). 按任务更新待办, 在验证完成后追加版本记录. 修改历史记录须获用户明确授权.
+- 内部工作先读取根目录的 `AGENTS.md` 及适用的作用域指令.
 - 修改 `AGENTS.md` 或 `INTEGRATION.md` 须获用户明确授权.
 - 使用其他仓库的资源前, 先读取其 `INTEGRATION.md`. 接入方将资源提供方视为只读依赖, 仅通过声明的公共接口使用资源. 对外部仓库的必要修改须另获明确授权. 接入协议缺失或无法读取时, 在继续接入前报告限制.
 

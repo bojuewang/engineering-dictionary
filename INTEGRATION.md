@@ -1,6 +1,6 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.1.5\
-**Last updated:** 2026-12-03
+**Version:** 1.1.6\
+**Last updated:** 2026-12-03 12:32:41
 
 # Engineering Dictionary integration
 
@@ -95,7 +95,7 @@
 1. 从 [README.md](README.md) 了解项目用途, 再看[架构](docs/architecture.md)和[规范](docs/specification.md).
 2. 从[分类索引](dictionary/taxonomy.md)找到权威词条. 以[术语表](dictionary/engineering-terms.md)中的英文标题和中文定义为准, 通过[语义关系](dictionary/semantic-relationships.md)理解关联概念.
 3. 按任务查[文件](protocols/file-naming.md), [目录](protocols/directory-naming.md), [资源命名](protocols/naming-conventions.md), [版本](protocols/versioning.md)或[文档架构](protocols/documentation-architecture.md)协议. 新增内容可从[词条模板](templates/term.md)和[协议模板](templates/protocol.md)起步.
-4. 从[核查记录](docs/validation/verification.md)区分已验证的证据和核查范围. 用[路线图](TODO.md)了解计划, 用[变更日志](VERSION.md)定位已记录的变动.
+4. 从[核查记录](docs/validation/verification.md)区分已验证的证据和核查范围.
 
 ## 常用术语
 
@@ -122,8 +122,6 @@ flowchart LR
     templates --> protocol["protocol.md"]
     governance --> architecture["docs/architecture.md"]
     governance --> specification["docs/specification.md"]
-    governance --> roadmap["TODO.md"]
-    governance --> changelog["VERSION.md"]
     governance --> verification["docs/validation/verification.md"]
     git --> attrs[".gitattributes"]
     git --> ignore[".gitignore"]

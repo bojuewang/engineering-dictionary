@@ -1,6 +1,6 @@
 **Email:** bojue.math@gmail.com\
-**Version:** 1.0.7\
-**Last updated:** 2026-12-03
+**Version:** 1.0.8\
+**Last updated:** 2026-12-03 12:32:41
 
 # Architecture
 
@@ -14,7 +14,7 @@ flowchart LR
 
 - [`dictionary/`](../dictionary/) 保存权威定义, 分类索引和关系. 一个概念只定义一次, 其他文档链接到词条.
 - [`protocols/`](../protocols/) 保存工作规则. [`templates/`](../templates/) 保存对应的可复制格式.
-- 根目录提供项目入口, 待办与版本记录. `docs/` 保存架构, 规范和核查证据, `scripts/` 保存项目文档初始化脚本. 实际用例或工具有明确需求时再独立存放.
+- 根目录提供项目入口. `docs/` 保存架构, 规范和核查证据, `scripts/` 保存项目文档初始化脚本. 实际用例或工具有明确需求时再独立存放.
 
 移动词条时更新引用. 词条与协议格式见 [Specification](specification.md).
 
